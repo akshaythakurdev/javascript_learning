@@ -56,18 +56,50 @@ class Person{
 
     set firstname(newFirstname){
         if(typeof newFirstname === "string" && newFirstname.length > 0 ){
-            this.firstname
+            this._firstname = newFirstname;
         }
         else{
+            console.error("First name must be non empty string");
 
         }
     }
+        set lastname(newLastname){
+        if(typeof newLastname === "string" && newLastname.length > 0 ){
+            this._lastname = newLastname;
+        }
+        else{
+            console.error("Last name must be non empty string");
+
+        }
+    }
+    set age(newAge){
+        if(typeof newAge ==="number" && newAge >= 0 ){
+            this._age = newAge;
+
+        }else{
+            console.error("Age must be a non newgative number");
+            
+        }
+    }
     
+    get firstname(){
+       return this._firstname 
+    }
+    get lastname(){
+         return this._lastname 
+    }
+    get age(){
+         return this._age
+    }
+    get fullname(){
+        return this._firstname + " " + this._lastname   
+    }
     
 }
 
 
-const person = new Person("", 69, "abc");
+const person = new Person("Akshay", "Thakur", 30);
 console.log(person.firstname);
 console.log(person.lastname);
+console.log(person.fullname);
 console.log(person.age);
