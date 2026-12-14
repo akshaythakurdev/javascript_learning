@@ -46,55 +46,55 @@
 // console.log(rectangle.area);
 
 
-class Person{
+class Person {
 
-    constructor(firstname, lastname, age){
+    constructor(firstname, lastname, age) {
         this.firstname = firstname;
         this.lastname = lastname;
         this.age = age;
     }
 
-    set firstname(newFirstname){
-        if(typeof newFirstname === "string" && newFirstname.length > 0 ){
+    set firstname(newFirstname) {
+        if (typeof newFirstname === "string" && newFirstname.length > 0) {
             this._firstname = newFirstname;
         }
-        else{
+        else {
             console.error("First name must be non empty string");
 
         }
     }
-        set lastname(newLastname){
-        if(typeof newLastname === "string" && newLastname.length > 0 ){
+    set lastname(newLastname) {
+        if (typeof newLastname === "string" && newLastname.length > 0) {
             this._lastname = newLastname;
         }
-        else{
+        else {
             console.error("Last name must be non empty string");
 
         }
     }
-    set age(newAge){
-        if(typeof newAge ==="number" && newAge >= 0 ){
+    set age(newAge) {
+        if (typeof newAge === "number" && newAge >= 0) {
             this._age = newAge;
 
-        }else{
+        } else {
             console.error("Age must be a non newgative number");
-            
+
         }
     }
-    
-    get firstname(){
-       return this._firstname 
+
+    get firstname() {
+        return this._firstname
     }
-    get lastname(){
-         return this._lastname 
+    get lastname() {
+        return this._lastname
     }
-    get age(){
-         return this._age
+    get age() {
+        return this._age
     }
-    get fullname(){
-        return this._firstname + " " + this._lastname   
+    get fullname() {
+        return this._firstname + " " + this._lastname
     }
-    
+
 }
 
 
